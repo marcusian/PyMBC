@@ -1,0 +1,11 @@
+/.DS_Store
+/.venv
+/COMPARISON_WITH_PYAPS.md
+/PACKAGE_REVIEW.md
+/PYAPS_ANALYSIS.md
+/REGULAR_INSTALL_TEST.md
+/py/PyMBC.egg-info
+/py/__pycache__
+/py/PyMBC/__pycache__
+/py/PyMBC.egg-info
+/py/PyMBC/__pycache__
